@@ -5,7 +5,7 @@ import React, { useState, useEffect } from "react";
 const CountDownDays = () => {
   const calculateTimeLeft = () => {
     const currentDate = new Date();
-    const targetDate = new Date("2023-12-15T00:00:00"); // we set target countdown time 
+    const targetDate = new Date("2024-01-15T00:00:00"); // we set target countdown time 
     const difference = targetDate - currentDate;
 
     if (difference > 0) {

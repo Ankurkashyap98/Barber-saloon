@@ -1,0 +1,106 @@
+@font-face {
+    font-family: "Poppins100";
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Thin.ttf);
+}
+
+.Poppins100 {
+    font-family: var(--pop-thin) !important;
+}
+@font-face {
+    font-family: "Poppins200";
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-ExtraLight.ttf);
+}
+
+.Poppins200 {
+    font-family: var(--pop-extraLight) !important;
+}
+
+@font-face {
+    font-family: "Poppins300";
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Light.ttf);
+}
+
+.Poppins300 {
+    font-family: var(--pop-light) !important;
+}
+
+@font-face {
+    font-family: "Poppins400";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Regular.ttf);
+}
+
+.Poppins400 {
+    font-family: var(--pop-regular) !important;
+}
+
+@font-face {
+    font-family: "Poppins500";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Medium.ttf);
+}
+
+.Poppins500 {
+    font-family: var(--pop-medium) !important;
+}
+
+@font-face {
+    font-family: "Poppins600";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-SemiBold.ttf);
+}
+
+.Poppins600 {
+    font-family: var(--pop-semibold) !important;
+}
+
+@font-face {
+    font-family: "Poppins700";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Bold.ttf);
+}
+
+.Poppins700 {
+    font-family: var(--pop-bold) !important;
+}
+
+@font-face {
+    font-family: "Poppins800";
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-ExtraBold.ttf);
+}
+
+.Poppins800 {
+    font-family: var(--pop-extraBold) !important;
+}
+
+@font-face {
+    font-family: "Poppins900";
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url(../fonts/Poppins/Poppins-Black.ttf);
+}
+
+.Poppins900 {
+    font-family: var(--pop-black) !important;
+}

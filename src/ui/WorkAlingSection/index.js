@@ -45,9 +45,9 @@ const WorkAlingSection = () => {
                   variant="caption"
                   className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation.
+                  Browse through our extensive list of verified salons and barbershops 
+                  in your area. View ratings, reviews, services offered, and real-time 
+                  availability to find the perfect match for your grooming needs.
                 </Typography>
               </Box>
             </Box>
@@ -79,9 +79,9 @@ const WorkAlingSection = () => {
                   variant="caption"
                   className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation.
+                  Book your appointment instantly or join a virtual queue without physically 
+                  waiting at the salon. Select your preferred barber, services, and time slot 
+                  with just a few taps on your mobile device.
                 </Typography>
               </Box>
             </Box>
@@ -107,9 +107,9 @@ const WorkAlingSection = () => {
                     variant="caption"
                     className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                   >
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                    do eiusmod tempor incididunt ut labore et dolore magna
-                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+                    Stay updated with real-time notifications about your queue position and 
+                    estimated wait time. Get turn-by-turn directions to the salon and receive 
+                    alerts when it's almost your turn.
                   </Typography>
                 </Box>
               </Box>
@@ -149,9 +149,9 @@ const WorkAlingSection = () => {
                     variant="caption"
                     className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                   >
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                    do eiusmod tempor incididunt ut labore et dolore magna
-                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+                    Arrive at the salon at your scheduled time and skip the waiting room. 
+                    Check in quickly using the app and enjoy your premium grooming experience 
+                    with your preferred barber or stylist.
                   </Typography>
                 </Box>
               </Box>
@@ -177,9 +177,9 @@ const WorkAlingSection = () => {
                   variant="caption"
                   className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam.
+                  Complete your payment seamlessly through the app with multiple payment options. 
+                  View your service history and receive digital receipts for all transactions 
+                  in one convenient place.
                 </Typography>
               </Box>
             </Box>
@@ -219,9 +219,9 @@ const WorkAlingSection = () => {
                   variant="caption"
                   className="Poppins400 text-[--dark-caption-text]  !text-base capitalize"
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation.
+                  Share your experience by rating your barber and leaving a review. 
+                  Help other customers discover great stylists and salons while helping 
+                  barbershops improve their services.
                 </Typography>
               </Box>
             </Box>

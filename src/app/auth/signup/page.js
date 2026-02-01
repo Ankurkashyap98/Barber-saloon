@@ -122,7 +122,7 @@ const Signup = () => {
           <Box>
             <PrimaryHeading PrimaryText="Sign" NormalText="Up" />
             <Typography className="Poppins400 !mb-5 lg:!mb-2 md:!mb-4 !mt-2 xl:!mt-2 lg:!mt-2 lg:!text-base !text-xs !pr-4 xsml:!mb-6">
-              Lorem ipsum dolor sit amet adipisicing elit.
+              Join Qiko today and start managing your salon business efficiently.
             </Typography>
           </Box>
           <Box className="w-full">

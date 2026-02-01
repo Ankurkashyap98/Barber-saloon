@@ -109,7 +109,7 @@ const SignIn = () => {
               <Box className="md:!mt-10 xl:!mt-0 xsml:!mt-12">
                 <PrimaryHeading PrimaryText="Sign" NormalText="In" />
                 <Typography className="Poppins400 !mb-5 lg:!mb-2 md:!mb-4 !mt-2 xl:!mt-2 lg:!mt-2 lg:!text-base !text-xs !pr-4 xsml:!mb-6">
-                  Lorem ipsum dolor sit amet adipisicing elit.
+                  Welcome back! Sign in to manage your salon, view bookings, and grow your business.
                 </Typography>
               </Box>
               <Box className="!mb-4 w-full">

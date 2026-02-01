@@ -31,10 +31,10 @@ const CustomeBarberApp = () => {
                 variant="caption"
                 className="text-[--dark-caption-text] Poppins400 !text-[18px]"
               >
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat.
+                Browse nearby salons, book appointments instantly, and manage your grooming 
+                schedule effortlessly. Track your queue position in real-time, receive 
+                notifications, and enjoy a seamless check-in experience. Rate your barber 
+                and build your grooming history, all in one convenient app.
               </Typography>
             </Box>
           </Box>
@@ -83,10 +83,10 @@ const CustomeBarberApp = () => {
                 variant="caption"
                 className="text-[--dark-caption-text] Poppins400 !text-[18px]"
               >
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                enim ad minim veniam, quis nostrud exercitation ullamco laboris
-                nisi ut aliquip ex ea commodo consequat.
+                Streamline your salon operations with powerful management tools. Accept bookings, 
+                manage queues, track customer appointments, and grow your business. Access detailed 
+                analytics, customer profiles, and revenue reports to make informed decisions and 
+                provide exceptional service.
               </Typography>
             </Box>
           </Box>

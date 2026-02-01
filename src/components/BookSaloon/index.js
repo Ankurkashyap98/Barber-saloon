@@ -23,10 +23,10 @@ const BookSaloon = () => {
             variant="span"
             className="leading-normal paraWidth max-w-[1020px] lastScreenDesk text-[--grey-text] flex justify-center text-base Poppins400 text-center !mt-7"
           >
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat.
+            Transform the way you manage your salon business with our comprehensive 
+            platform. Connect with more customers, streamline appointments, reduce 
+            no-shows, and grow your revenue. Join hundreds of successful salons already 
+            using Qiko to revolutionize their business operations.
           </Typography>
         </Box>
         <Box className=" flex justify-center  relative z-[1] sm:!px-0 !px-2" data-aos="zoom-out-up">

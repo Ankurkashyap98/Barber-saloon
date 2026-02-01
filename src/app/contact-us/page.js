@@ -82,10 +82,10 @@ function ContactUs() {
             Get in touch with us
           </Typography>
           <Typography className="Poppins400 lg:!text-base 5xl:max-w-[806px] xl:max-w-[600px] w-full !text-sm !text-[#4A4A4A] xl:pr-5 xl:!mb-0 !mb-12">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-            aliquip ex ea commodo consequat.
+            Have questions about our salon booking platform? Need assistance with your 
+            account or booking? Our dedicated support team is here to help you. Reach out 
+            to us through email or phone, and we'll get back to you as soon as possible. 
+            We're committed to providing you with the best experience.
           </Typography>
         </Box>
 

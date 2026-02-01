@@ -28,37 +28,37 @@ function FAQs() {
     {
       panel: "panel1",
       question:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+        "How do I book an appointment at a salon?",
       answer:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Booking an appointment is simple! Download the Qiko app, browse salons near you, select your preferred barber or stylist, choose your desired services, and pick an available time slot. You'll receive instant confirmation via SMS and email. You can also join a virtual queue if you prefer walk-in service without the physical wait.",
     },
     {
       panel: "panel2",
       question:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+        "Can I cancel or reschedule my appointment?",
       answer:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Yes, you can cancel or reschedule your appointment directly through the app. Simply go to your bookings section, select the appointment you want to modify, and choose either reschedule or cancel. We recommend doing this at least 2 hours before your scheduled time to avoid any cancellation fees and to give the salon time to accommodate other customers.",
     },
     {
       panel: "panel3",
       question:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+        "How does the virtual queue system work?",
       answer:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "The virtual queue allows you to join a salon's waiting list remotely. Simply select the salon and services you want, and you'll be added to the queue. You'll receive real-time updates on your position and estimated wait time. When it's almost your turn, you'll get a notification to head to the salon. This way, you can wait comfortably at home or nearby instead of in the salon waiting room.",
     },
     {
       panel: "panel4",
       question:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+        "What payment methods are accepted?",
       answer:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Qiko supports multiple payment methods for your convenience, including credit cards, debit cards, digital wallets, and cash payments at the salon. You can save your preferred payment method in the app for quick checkout. All transactions are secure and encrypted to protect your financial information.",
     },
     {
       panel: "panel5",
       question:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.",
+        "How do I find the best-rated salons and barbers in my area?",
       answer:
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "Use the search and filter features in the Qiko app to discover top-rated salons near you. You can filter by ratings, reviews, distance, services offered, and price range. Read customer reviews, view photos of previous work, and check barber profiles to find the perfect match for your grooming needs. The app also shows real-time availability to help you book immediately.",
     },
   ];
 

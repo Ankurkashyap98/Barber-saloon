@@ -26,13 +26,11 @@ const AboutQiko = () => {
           </Box>
           <Box className="w-full" data-aos="fade-left">
             <Typography className="Poppins400 md:!text-lg !text-base text-[--dark-caption-text]">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              We are revolutionizing the way you book salon and barber appointments. 
+              Our platform connects customers with top-rated salons and barbershops, 
+              offering seamless booking, real-time availability, and digital queue management. 
+              Say goodbye to long waiting times and hello to a modern, convenient grooming 
+              experience that fits perfectly into your busy lifestyle.
             </Typography>
           </Box>
         </Box>
@@ -43,19 +41,16 @@ const AboutQiko = () => {
               Crafting Your Beauty, Redefining Salon Booking Dynamics
             </Typography>
             <Typography className="Poppins400 md:!text-lg !text-base text-[--dark-caption-text]">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Our mission is to bridge the gap between customers and salon professionals 
+              through innovative technology. We provide barbers and salon owners with powerful 
+              tools to manage their business efficiently, while giving customers the freedom 
+              to book appointments instantly, track wait times, and discover the best grooming 
+              services in their area.
             </Typography>
             <Typography className="Poppins400 md:!text-lg !text-base  !mt-4 xl:!mb-16 !mb-12">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat.
+              Join thousands of satisfied customers who have transformed their salon experience 
+              with Qiko. Whether you're looking for a quick trim, a fresh style, or a complete 
+              makeover, we make booking your next appointment effortless and enjoyable.
             </Typography>
             <Link
               href="/auth/signup"

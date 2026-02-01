@@ -14,37 +14,37 @@ const featureData = [
     icon: CalendarDateIcon,
     title: "Online Bookings",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Book appointments anytime, anywhere with our easy-to-use online booking system. Choose your preferred date, time, and barber with real-time availability updates and instant confirmation.",
   },
   {
     icon: UsersIcons,
     title: "Virtual Queues",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Join the queue remotely and track your position in real-time. No more physical waiting rooms - manage your time efficiently while we keep you updated on your turn.",
   },
   {
     icon: EmptyCalendarIcon,
     title: "Check Ins",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Quick and contactless check-in using your mobile device. Simply scan the QR code or tap check-in when you arrive, and we'll notify your barber immediately.",
   },
   {
     icon: MobileMessageIcon,
     title: "SMS Confirmations",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Receive instant SMS notifications for booking confirmations, reminders, and queue updates. Stay informed with timely alerts about your appointment status and estimated wait time.",
   },
   {
     icon: MobileTouchIcon,
     title: "Tailored Experience",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Personalized service recommendations based on your preferences and history. Save your favorite styles, barbers, and services for a customized grooming experience every time.",
   },
   {
     icon: ClipboardIcon,
     title: "Post Shopping Surveys",
     description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.",
+      "Share your feedback through quick post-service surveys. Help us improve our services and assist other customers in making informed decisions about their grooming needs.",
   },
 ];
 
@@ -78,10 +78,10 @@ const OfferSection = ({ className }) => {
                   variant="caption"
                   className="text-[--white-text] Poppins400 !text-base"
                 >
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi ut aliquip ex ea commodo consequat.
+                  Discover our comprehensive suite of features designed to streamline 
+                  your salon booking experience. From online appointments to personalized 
+                  services, we provide everything you need for convenient and efficient 
+                  grooming management.
                 </Typography>
               </Box>
             </Grid>
